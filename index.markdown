@@ -4,3 +4,12 @@
 
 layout: home
 ---
+
+I still have a lot to do here D:
+
+To Do List: 
+- Images and embeds
+- Fixing writing/language (consistency, voice, tense, etc.)
+- Add refernces and links
+- Extracurriculars
+- Add link to high school assignments

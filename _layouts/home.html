@@ -1,0 +1,50 @@
+---
+layout: default
+---
+
+<div class="home">
+  {%- if page.title -%}
+    <h1 class="page-heading">{{ page.title }}</h1>
+  {%- endif -%}
+
+  {{ content }}
+
+  {%- if site.posts.size > 0 -%}
+    <h2 class="post-list-heading">Selected Projects</h2>
+    <ul class="post-list">
+      {%- for post in site.posts -%}
+      <li>
+        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+        <span class="post-meta">{{ post.date | date: date_format }}</span>
+        <h3>
+          <a class="post-link" href="{{ post.url | relative_url }}">
+            {{ post.title | escape }}
+          </a>
+        </h3>
+        {%- if site.show_excerpts -%}
+          {{ post.excerpt }}
+        {%- endif -%}
+      </li>
+      {%- endfor -%}
+    </ul>
+
+    <!-- <h2 class="post-list-heading">High School Computer Science</h2>
+    <ul class="post-list">
+      <a class="post-link" href="http://hezhang2.github.io/Home">Processing Assignments</a>
+    </ul>
+
+    <h2 class="post-list-heading">Extracurriculars</h2>
+    <ul class="post-list">
+      {% for extracurricular in site.extracurriculars %}
+      <li>
+        <h3>
+          <a class="post-link" href="{{ extracurricular.url | relative_url }}">
+            {{ extracurricular.title | escape }}
+          </a>
+        </h3>
+      </li> 
+      {% endfor %}
+    <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | relative_url }}">via RSS</a></p>
+  {%- endif -%} -->
+
+</div>

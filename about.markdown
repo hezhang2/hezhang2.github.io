@@ -4,15 +4,6 @@ title: About
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+Hello! My name is Helen, and I am a recent graduate from Cal Poly with a bachelor's degree in electrical engineering. Throughout years of exploring engineering and technology, I've created many projects that I am proud of. I've set up this portfolio site as a way to reflect on my personal growth and share my work with my friends and colleagues.
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
-
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
-
-
-[jekyll-organization]: https://github.com/jekyll
+I currently work as an office assistant in the San Francisco Bay Area. In my free time, I love reading novels and webcomics, sewing, and playing video games.
